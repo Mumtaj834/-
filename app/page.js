@@ -1,7 +1,7 @@
 "use client";
 import { useMemo, useState } from "react";
-import { MENU, WHATSAPP_NUMBER, CURRENCY } from "./menu";
-import FoodImage from "./FoodImage";
+import { MENU, WHATSAPP_NUMBER, CURRENCY } from "../menu";
+import FoodImage from "../FoodImage";
 
 const CATS = ["All", ...Array.from(new Set(MENU.map((m) => m.cat)))];
 
