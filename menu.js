@@ -1,6 +1,9 @@
 // ====== EDIT HERE ======
 // Your WhatsApp number: country code + number, no "+" or spaces. Example Nepal: 9779812345678
-export const WHATSAPP_NUMBER = "9779800000000";
+export const WHATSAPP_NUMBERS = [
+  "9779817268694",
+  "9779817272345"
+];
 export const CURRENCY = "Rs.";
 
 // To use a real photo: upload it to public/images/ and set image: "/images/chiya.jpg"
