@@ -2,7 +2,6 @@
 // Your WhatsApp number: country code + number, no "+" or spaces. Example Nepal: 9779812345678
 export const WHATSAPP_NUMBERS = [
   "9779817268694",
-  "9779817272345"
 ];
 export const CURRENCY = "Rs.";
 
